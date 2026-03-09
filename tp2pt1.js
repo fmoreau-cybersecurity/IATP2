@@ -1,0 +1,12 @@
+const div1 = document.createElement('div');
+const div2 = document.createElement('div');
+const div3 = document.createElement('div');
+const div4 = document.createElement('div');
+div1.textContent = "exo1";
+div2.textContent = maVariableLocal;
+div3.textContent = maVariableGlobal;
+div4.textContent = MACONSTANTE;
+document.body.appendChild(div1);
+document.body.appendChild(div2);
+document.body.appendChild(div3);
+document.body.appendChild(div4);
